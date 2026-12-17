@@ -1,0 +1,5 @@
+# Окружение и кэш Python не нужны в образе
+.venv
+venv
+__pycache__
+*.pyc
